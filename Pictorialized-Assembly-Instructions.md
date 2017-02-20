@@ -2,8 +2,10 @@
 1. Get started with the Build of Materials (BOM) laid out and organized.
 ![Build of Materials](http://www.hak4kidz.com/images/badge/1.jpg)
 
+2. The laminated event badge is strong enough to support these electronics. Make sure to have 2 holes (indicated as hearts) for the battery solder pins and 2 cuts on the right side that is location sensitive.
 ![](http://www.hak4kidz.com/images/badge/2.jpg)
 
+3. 8-pin stackable header and LED array.
 ![](http://www.hak4kidz.com/images/badge/3.jpg)
 
 ![](http://www.hak4kidz.com/images/badge/4.jpg)
