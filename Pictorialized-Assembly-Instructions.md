@@ -125,7 +125,7 @@
 42. Again, more blinky lights, cause they are fun. Enjoy your hackable badge!!
 ![](http://www.hak4kidz.com/images/badge/43.jpg)
 
-Please share your creations with this badge with Hak4Kidz. We would love to hear from you.
+Please share your creations from this badge with Hak4Kidz. We would love to hear from you.
 [Facebook](https://facebook.com/Hak4Kidz)
 [Twitter](https://twitter.com/Hak4Kidz)
 
