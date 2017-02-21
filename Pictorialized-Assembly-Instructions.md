@@ -68,42 +68,64 @@
 23. This is how your work should look from the side angle.
 ![](http://www.hak4kidz.com/images/badge/23.jpg)
 
+24. Measure double-sided tape to the length of the back of the Arduino Pro Mini, which is roughly 2.5cm. Cut the measure piece of tap in half, the *long* way.
 ![](http://www.hak4kidz.com/images/badge/24.jpg)
 
+25. Adhere both halves together. You should have a strip that's protected on both sides.
 ![](http://www.hak4kidz.com/images/badge/25.jpg)
 
+26. Lift the black and red wires up, remove one of the protective covers from the double-sided tape, press it onto the back of the board.
 ![](http://www.hak4kidz.com/images/badge/26.jpg)
 
+27. Dry fit the wires onto the laminated paper badge. They should line up like this, AND you should have enough room to adhere the board to the front of the paper badge. After you made adjustments and got everything oriented correctly, remove the second piece of protective covering on the tape and press it to the laminated paper badge. See step 28 for a visual.
 ![](http://www.hak4kidz.com/images/badge/27.jpg)
 
+28. This is how the board should look when properly adhered to the laminated paper badge.
 ![](http://www.hak4kidz.com/images/badge/28.jpg)
 
-![](http://www.hak4kidz.com/images/badge/29.jpg)
-
+29. Cut another piece of double-sided tape to fit on the back of the flat cell battery holder. Trim the corners off so it looks cleaner from the front.
 ![](http://www.hak4kidz.com/images/badge/30.jpg)
 
+30. Remove the protective cover and adhere the battery holder to the laminated paper badge. HINT: Notice the orientation of the battery holder. The positive lead should be at the bottom of laminated paper badge. If you get this reversed, the battery won't turn on the board.
 ![](http://www.hak4kidz.com/images/badge/31.jpg)
 
+31. Adjust the black and red wires so they line up to the battery leads. 
 ![](http://www.hak4kidz.com/images/badge/32.jpg)
 
+32. With a pair of wire cover cutters, remove enough of the wire cover to expose wiring up to the edge of the heart/hole.
 ![](http://www.hak4kidz.com/images/badge/33.jpg)
 
+33. With the needle-nose pliers, bend the exposed wire to make a loop around the battery leads.
 ![](http://www.hak4kidz.com/images/badge/34.jpg)
 
+34. Cover the wires and leads with solder to make a strong connection. Why so much solder you ask? Because when this was field tested using less solder, that was the first thing that broke. Gaff tape, lots of fail, and lots of patients got things working again. Just trying to help you learn from my mistakes.
 ![](http://www.hak4kidz.com/images/badge/35.jpg)
 
+35. Test your hard work with a CR2032 3-volt flat cell battery. A constant red light on the board and a quick blinking green light means SUCCESS!!
 ![](http://www.hak4kidz.com/images/badge/36.jpg)
 
+36. Add the LED array to pins 2 through 9.
 ![](http://www.hak4kidz.com/images/badge/37.jpg)
 
+37. Time to program the board! Attach the FTDI basic breakout USB to serial IC board to the Arduino board. Make sure the other USB end is connected to a computer with the [Arduino Studio IDE](https://www.arduino.cc/en/Main/Software) installed. To test your soldering skills, remove the battery. You can program the board with the battery still in the holder.
 ![](http://www.hak4kidz.com/images/badge/38.jpg)
 
+38. Red and green lights means the FTDI and the Arduino are establishing a connection.
 ![](http://www.hak4kidz.com/images/badge/39.jpg)
 
+39. Fast blinking red and green lights means the Arduino IDE is sending the sketch (program in Arduino-speak) to the board.
 ![](http://www.hak4kidz.com/images/badge/40.jpg)
 
+40. When the program is written to the board successfully, it will run automatically. This is an example of a test program that activates all of the LEDs.
 ![](http://www.hak4kidz.com/images/badge/41.jpg)
 
+41. This is the last two letters of the word 'fox' scrolling by.
 ![](http://www.hak4kidz.com/images/badge/42.jpg)
 
+42. Again, more blinky lights, cause they are fun. Enjoy your hackable badge!!
 ![](http://www.hak4kidz.com/images/badge/43.jpg)
+
+Please share your creations with this badge with Hak4Kidz. We would love to hear from you.
+[Facebook](https://facebook.com/Hak4Kidz)
+[Twitter](https://twitter.com/Hak4Kidz)
+
